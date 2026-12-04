@@ -1,0 +1,25 @@
+Chronology Protection, Energy Conditions, and Quantum Constraints
+=================================================================
+
+1. Hawking's Chronology Protection Conjecture (1992)
+----------------------------------------------------
+Stephen Hawking proposed that "the laws of physics do not allow the appearance of closed timelike curves."
+Key arguments:
+- Compactly generated Cauchy horizons (where a time machine is built in a finite region of spacetime without pre-existing CTCs) classically require violations of the Weak Energy Condition (WEC).
+- In Quantum Field Theory in Curved Spacetime (QFTCS), virtual quanta can traverse almost-closed null geodesics arbitrarily many times as a chronology horizon is approached.
+- Semi-classical calculations of the renormalized expectation value of the stress-energy tensor <T_{mu nu}> typically diverge as one approaches the chronology horizon, suggesting that quantum back-reaction disrupts or destroys the spacetime geometry before CTCs can form.
+
+2. Kay-Radzikowski-Wald Theorem (1997)
+--------------------------------------
+Kay, Radzikowski, and Wald proved that in spacetimes with a compactly generated chronology horizon, no quantum state satisfies the Hadamard condition everywhere on the chronology horizon. Consequently, semi-classical QFTCS cannot even define a well-behaved <T_{mu nu}> on the horizon, pushing the final verdict into full Quantum Gravity (which remains incomplete).
+
+3. Energy Conditions & Quantum Inequalities
+-------------------------------------------
+- Classical matter obeys the Null Energy Condition (NEC: T_{mu nu} k^mu k^nu >= 0 for all null vectors k^mu).
+- While quantum effects (such as the Casimir effect and squeezed vacuum states) can produce localized negative energy densities, Ford-Roman Quantum Inequalities and the Achronal Averaged Null Energy Condition (ANEC) severely constrain the magnitude and duration of negative energy.
+- These bounds make macroscopic traversable wormholes extraordinarily difficult or impossible to sustain with known quantum fields.
+
+4. Novikov Self-Consistency Principle & Quantum Mechanics
+---------------------------------------------------------
+- Igor Novikov conjectured that if CTCs did exist, only self-consistent histories (with zero probability for paradox-creating actions) could occur.
+- In quantum mechanics, frameworks such as Deutsch's CTC model (D-CTCs) and post-selected teleportation (P-CTCs) explore how quantum states might evolve consistently in the presence of CTCs, though both introduce non-standard features (non-linearity or non-unitary post-selection).
